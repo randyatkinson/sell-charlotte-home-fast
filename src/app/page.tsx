@@ -18,6 +18,32 @@ export default function Home() {
           </button>
         </div>
       </section>
+
+      {/* 🔹 Trust Signals */}
+      <section className="bg-gray-50 py-12">
+        <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          <div>
+            <p className="text-lg font-semibold">🏠 Local Charlotte Home Buyers</p>
+            <p className="text-gray-600 mt-2">
+              We specialize in the Charlotte real estate market.
+            </p>
+          </div>
+
+          <div>
+            <p className="text-lg font-semibold">💰 No Fees or Commissions</p>
+            <p className="text-gray-600 mt-2">
+              You pay nothing — we cover all closing costs.
+            </p>
+          </div>
+
+          <div>
+            <p className="text-lg font-semibold">⏱ Close in as Little as 7 Days</p>
+            <p className="text-gray-600 mt-2">
+              Choose your closing date — fast or flexible.
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }
