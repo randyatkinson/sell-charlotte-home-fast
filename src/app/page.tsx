@@ -1,3 +1,9 @@
+import type { Metadata } from "next";
+export const metadata: Metadata = {
+  title: "Sell Your Charlotte House Fast | Cash Home Buyers Charlotte NC",
+  description:
+    "Sell your house fast in Charlotte, NC. We buy houses for cash in any condition. No repairs, no fees, close in as little as 7 days.",
+};
 export default function Home() {
   return (
     <main className="min-h-screen bg-white">
