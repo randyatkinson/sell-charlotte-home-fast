@@ -45,7 +45,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 🔹 How It Works */}
+      {/* How It Works */}
       <section className="py-20 px-6 max-w-6xl mx-auto">
         <h2 className="text-3xl font-bold text-center">
           How Our Home Buying Process Works
@@ -75,6 +75,51 @@ export default function Home() {
               Pick your closing date — fast or flexible. We handle the rest.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* 🔹 Lead Capture Form */}
+      <section className="bg-green-600 py-20 px-6">
+        <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8">
+          <h2 className="text-3xl font-bold text-center">
+            Get Your Fair Cash Offer
+          </h2>
+
+          <p className="mt-4 text-center text-gray-600">
+            Fill out the form below and we’ll contact you within 24 hours.
+            No obligation. No pressure.
+          </p>
+
+          <form className="mt-8 space-y-4">
+            <input
+              type="text"
+              placeholder="Property Address"
+              className="w-full border border-gray-300 rounded-md px-4 py-3"
+            />
+
+            <input
+              type="text"
+              placeholder="Your Name"
+              className="w-full border border-gray-300 rounded-md px-4 py-3"
+            />
+
+            <input
+              type="tel"
+              placeholder="Phone Number"
+              className="w-full border border-gray-300 rounded-md px-4 py-3"
+            />
+
+            <button
+              type="submit"
+              className="w-full bg-green-600 hover:bg-green-700 text-white text-lg font-semibold py-4 rounded-md"
+            >
+              Get My Cash Offer
+            </button>
+          </form>
+
+          <p className="mt-4 text-sm text-center text-gray-500">
+            Your information is 100% secure and will never be shared.
+          </p>
         </div>
       </section>
     </main>
