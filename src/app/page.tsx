@@ -19,7 +19,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 🔹 Trust Signals */}
+      {/* Trust Signals */}
       <section className="bg-gray-50 py-12">
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
           <div>
@@ -40,6 +40,39 @@ export default function Home() {
             <p className="text-lg font-semibold">⏱ Close in as Little as 7 Days</p>
             <p className="text-gray-600 mt-2">
               Choose your closing date — fast or flexible.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* 🔹 How It Works */}
+      <section className="py-20 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold text-center">
+          How Our Home Buying Process Works
+        </h2>
+
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+          <div>
+            <div className="text-5xl font-bold text-green-600">1</div>
+            <h3 className="mt-4 text-xl font-semibold">Tell Us About Your House</h3>
+            <p className="mt-2 text-gray-600">
+              Fill out our quick form or call us. It only takes a few minutes.
+            </p>
+          </div>
+
+          <div>
+            <div className="text-5xl font-bold text-green-600">2</div>
+            <h3 className="mt-4 text-xl font-semibold">Get a Fair Cash Offer</h3>
+            <p className="mt-2 text-gray-600">
+              We’ll present a no-obligation cash offer within 24 hours.
+            </p>
+          </div>
+
+          <div>
+            <div className="text-5xl font-bold text-green-600">3</div>
+            <h3 className="mt-4 text-xl font-semibold">Close On Your Timeline</h3>
+            <p className="mt-2 text-gray-600">
+              Pick your closing date — fast or flexible. We handle the rest.
             </p>
           </div>
         </div>
