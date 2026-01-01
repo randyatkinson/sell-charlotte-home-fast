@@ -168,13 +168,75 @@ export default function Home() {
               stop foreclosure in Charlotte
             </a>.
           </p>
-          <p className="mt-6 text-gray-700">
-            If you’re behind on payments, we may be able to help you{" "}
+          <p className="text-gray-600 mt-4 text-center">
+            Selling because of divorce? Learn how to{" "}
             <a
-              href="/stop-foreclosure-charlotte"
+              href="/sell-house-divorce-charlotte"
               className="text-green-600 font-semibold underline"
             >
-              stop foreclosure in Charlotte
+              sell a house during divorce in Charlotte
+            </a>.
+          </p>
+          <p className="text-gray-600 mt-4 text-center">
+            House needs work? We can help you{" "}
+            <a
+              href="/sell-house-as-is-charlotte"
+              className="text-green-600 font-semibold underline"
+            >
+              sell your house as-is in Charlotte
+            </a>.
+          </p>
+          <p className="text-gray-600 mt-4 text-center">
+            Selling because of divorce? Learn how to{" "}
+            <a
+              href="/sell-house-divorce-charlotte"
+              className="text-green-600 font-semibold underline"
+            >
+              sell a house during divorce in Charlotte
+            </a>.
+          </p>
+
+          <p className="text-gray-600 mt-4 text-center">
+            House needs work? We can help you{" "}
+            <a
+              href="/sell-house-as-is-charlotte"
+              className="text-green-600 font-semibold underline"
+            >
+              sell your house as-is in Charlotte
+            </a>.
+          </p>
+          <p className="text-gray-600 mt-4 text-center">
+            Need to sell in Matthews?{" "}
+            <a href="/we-buy-houses-matthews-nc" className="text-green-600 font-semibold underline">
+              We buy houses in Matthews
+            </a>.
+          </p>
+
+          <p className="text-gray-600 mt-4 text-center">
+            Need to sell in Huntersville?{" "}
+            <a href="/we-buy-houses-huntersville-nc" className="text-green-600 font-semibold underline">
+              We buy houses in Huntersville
+            </a>.
+          </p>
+
+          <p className="text-gray-600 mt-4 text-center">
+            Need to sell in Concord?{" "}
+            <a href="/we-buy-houses-concord-nc" className="text-green-600 font-semibold underline">
+              We buy houses in Concord
+            </a>.
+          </p>
+
+          <p className="text-gray-600 mt-4 text-center">
+            Need to sell in Gastonia?{" "}
+            <a href="/we-buy-houses-gastonia-nc" className="text-green-600 font-semibold underline">
+              We buy houses in Gastonia
+            </a>.
+          </p>
+
+          <p className="text-gray-600 mt-4 text-center">
+            Need to sell in Monroe?{" "}
+            <a href="/we-buy-houses-monroe-nc" className="text-green-600 font-semibold underline">
+              We buy houses in Monroe
             </a>.
           </p>
 
