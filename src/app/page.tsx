@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+
 export const metadata: Metadata = {
   title: "Sell Your Charlotte House Fast | Cash Home Buyers Charlotte NC",
   description:
@@ -96,24 +97,34 @@ export default function Home() {
             No obligation. No pressure.
           </p>
 
-          <form className="mt-8 space-y-4">
-            <input
-              type="text"
-              placeholder="Property Address"
-              className="w-full border border-gray-300 rounded-md px-4 py-3"
-            />
+          <form
+              action="/api/lead"
+              method="POST"
+              className="mt-8 space-y-4">
+              <input
+                type="text"
+                name="address"
+                placeholder="Property Address"
+                required
+                className="w-full border border-gray-300 rounded-md px-4 py-3"
+              />
 
-            <input
-              type="text"
-              placeholder="Your Name"
-              className="w-full border border-gray-300 rounded-md px-4 py-3"
-            />
+              <input
+                type="text"
+                name="name"
+                placeholder="Your Name"
+                required
+                className="w-full border border-gray-300 rounded-md px-4 py-3"
+              />
 
-            <input
-              type="tel"
-              placeholder="Phone Number"
-              className="w-full border border-gray-300 rounded-md px-4 py-3"
-            />
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Phone Number"
+                required
+                className="w-full border border-gray-300 rounded-md px-4 py-3"
+              />
+
 
             <button
               type="submit"
