@@ -1,0 +1,99 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Sell a House During Divorce in Charlotte NC | Cash Offer",
+  description:
+    "Going through a divorce in Charlotte, NC and need to sell the house? We buy houses for cash, as-is. No repairs, no commissions, flexible closing.",
+};
+
+export default function SellHouseDivorceCharlotte() {
+  return (
+    <main className="min-h-screen bg-white">
+      {/* Hero */}
+      <section className="px-6 py-20 max-w-6xl mx-auto">
+        <h1 className="text-4xl md:text-5xl font-bold leading-tight">
+          Sell a House During Divorce in Charlotte, NC
+        </h1>
+
+        <p className="mt-6 text-xl text-gray-600 max-w-3xl">
+          Divorce can make selling a home complicated — timelines, repairs,
+          showings, and disagreements can drag things out. We help Charlotte
+          homeowners sell quickly for cash with a simple, neutral process.
+        </p>
+
+        <div className="mt-8">
+          <a
+            href="/#lead-form"
+            className="inline-block bg-green-600 hover:bg-green-700 text-white text-lg font-semibold px-8 py-4 rounded-lg"
+          >
+            Get a Cash Offer
+          </a>
+        </div>
+      </section>
+
+      {/* Common Pain Points */}
+      <section className="bg-gray-50 py-16 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl font-bold">
+            Common Challenges Selling a House During Divorce
+          </h2>
+
+          <ul className="mt-6 list-disc pl-6 text-gray-700 space-y-2">
+            <li>One spouse wants to sell, the other is unsure</li>
+            <li>The home needs repairs or cleanup</li>
+            <li>You need a fast sale to move forward</li>
+            <li>Keeping the home market-ready is stressful</li>
+            <li>Agent fees and long listing timelines don’t help</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* How We Help */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold">
+          A Simple Way to Sell (No Repairs, No Showings)
+        </h2>
+
+        <p className="mt-6 text-gray-700 max-w-4xl">
+          We buy houses in Charlotte as-is. If selling fast is the best option,
+          we can make a fair cash offer and close on a timeline that works for
+          both parties. No showings, no open houses, and no commissions.
+        </p>
+
+        <ul className="mt-6 list-disc pl-6 text-gray-700 space-y-2">
+          <li>Sell as-is — no repairs required</li>
+          <li>No agent commissions or fees</li>
+          <li>Choose a fast or flexible closing date</li>
+          <li>We handle paperwork and coordinate closing</li>
+        </ul>
+
+        <p className="mt-6 text-sm text-gray-500 max-w-4xl">
+          Note: We’re not attorneys and don’t provide legal advice. If you have
+          legal questions, consider speaking with a qualified attorney.
+        </p>
+      </section>
+
+      {/* CTA */}
+      <section className="bg-green-600 py-20 px-6">
+        <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">
+          <h2 className="text-3xl font-bold">
+            Request a Cash Offer for Your Charlotte Home
+          </h2>
+
+          <p className="mt-4 text-gray-600">
+            No obligation. No pressure. Just a clear path forward.
+          </p>
+
+          <div className="mt-6">
+            <a
+              href="/#lead-form"
+              className="inline-block bg-green-600 hover:bg-green-700 text-white text-lg font-semibold px-8 py-4 rounded-md"
+            >
+              Get My Cash Offer
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

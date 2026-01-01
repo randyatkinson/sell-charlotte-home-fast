@@ -105,6 +105,32 @@ export default function SellHouseFastCharlotte() {
           </div>
         </div>
       </section>
+            <p className="mt-6 text-gray-700">
+        If you’re behind on payments, we may be able to help you{" "}
+        <a
+          href="/stop-foreclosure-charlotte"
+          className="text-green-600 font-semibold underline"
+        >
+          stop foreclosure in Charlotte
+        </a>.
+      </p>
+        <p className="mt-6 text-gray-700">
+        Special situation? We also help homeowners{" "}
+        <a
+          href="/sell-house-divorce-charlotte"
+          className="text-green-600 font-semibold underline"
+        >
+          sell during divorce
+        </a>{" "}
+        and{" "}
+        <a
+          href="/sell-house-as-is-charlotte"
+          className="text-green-600 font-semibold underline"
+        >
+          sell as-is (no repairs)
+        </a>{" "}
+        in Charlotte.
+      </p>
     </main>
   );
 }
