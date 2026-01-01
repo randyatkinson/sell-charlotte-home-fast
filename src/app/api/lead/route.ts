@@ -2,8 +2,7 @@ import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 
 export async function POST(request: Request) {
-  console.log("🔥 API ROUTE HIT");
-
+  
   const formData = await request.formData();
 
   const address = formData.get("address");

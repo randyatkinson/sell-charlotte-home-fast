@@ -1,0 +1,124 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Stop Foreclosure in Charlotte NC | Sell Fast for Cash",
+  description:
+    "Facing foreclosure in Charlotte, NC? We buy houses for cash and can help you sell fast to avoid foreclosure. No repairs, no fees, flexible closing.",
+};
+
+export default function StopForeclosureCharlotte() {
+  return (
+    <main className="min-h-screen bg-white">
+      {/* Hero */}
+      <section className="px-6 py-20 max-w-6xl mx-auto">
+        <h1 className="text-4xl md:text-5xl font-bold leading-tight">
+          Stop Foreclosure in Charlotte, NC
+        </h1>
+
+        <p className="mt-6 text-xl text-gray-600 max-w-3xl">
+          If you’re behind on payments and facing foreclosure, you still have
+          options. We help homeowners in Charlotte sell quickly for cash and
+          avoid the stress of foreclosure when timing matters.
+        </p>
+
+        <div className="mt-8 flex flex-wrap gap-4">
+          <a
+            href="/#lead-form"
+            className="inline-block bg-green-600 hover:bg-green-700 text-white text-lg font-semibold px-8 py-4 rounded-lg"
+          >
+            Get a Cash Offer
+          </a>
+          <a
+            href="/sell-house-fast-charlotte"
+            className="inline-block bg-gray-900 hover:bg-black text-white text-lg font-semibold px-8 py-4 rounded-lg"
+          >
+            Sell House Fast (Main Page)
+          </a>
+        </div>
+
+        <p className="mt-6 text-sm text-gray-500 max-w-3xl">
+          Note: We’re not attorneys and don’t provide legal advice. If you’re
+          in active foreclosure, consider speaking with a qualified foreclosure
+          attorney or HUD-approved housing counselor as well.
+        </p>
+      </section>
+
+      {/* Options */}
+      <section className="bg-gray-50 py-16 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-3xl font-bold">
+            Options When You’re Facing Foreclosure
+          </h2>
+
+          <p className="mt-6 text-gray-700 max-w-4xl">
+            Depending on your situation and timeline, homeowners may consider
+            options like loan modification, repayment plans, selling the home,
+            or other alternatives. If selling is the best fit, a cash sale can
+            help you move quickly without repairs or showings.
+          </p>
+
+          <ul className="mt-6 list-disc pl-6 text-gray-700 space-y-2">
+            <li>Sell before the foreclosure process advances</li>
+            <li>Avoid costly repairs and agent commissions</li>
+            <li>Close fast or choose a flexible closing date</li>
+            <li>Move forward with a clean, simple process</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* How we help */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold">
+          How We Help You Sell Fast in Charlotte
+        </h2>
+
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+          <div>
+            <h3 className="text-xl font-semibold">1. Tell Us About the Home</h3>
+            <p className="mt-2 text-gray-600">
+              Submit the address and a few details. We’ll respond quickly.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-xl font-semibold">2. Get a Cash Offer</h3>
+            <p className="mt-2 text-gray-600">
+              We provide a no-obligation offer based on your timeline and the
+              property’s condition.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="text-xl font-semibold">3. Close & Move On</h3>
+            <p className="mt-2 text-gray-600">
+              If you accept, we coordinate closing and handle the paperwork.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="bg-green-600 py-20 px-6">
+        <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">
+          <h2 className="text-3xl font-bold">
+            Request a Cash Offer Today
+          </h2>
+
+          <p className="mt-4 text-gray-600">
+            No pressure. No obligation. If selling fast is the best option,
+            we’ll make it simple.
+          </p>
+
+          <div className="mt-6">
+            <a
+              href="/#lead-form"
+              className="inline-block bg-green-600 hover:bg-green-700 text-white text-lg font-semibold px-8 py-4 rounded-md"
+            >
+              Get My Cash Offer
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

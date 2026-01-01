@@ -16,13 +16,23 @@ export default function Home() {
 
         <p className="mt-6 text-xl text-gray-600 max-w-3xl mx-auto">
           We buy houses for cash in Charlotte, NC — any condition, any situation.
-          No repairs. No commissions. Close on your timeline.
+          No repairs. No commissions. Close on your timeline.{" "}
+        <a
+            href="/sell-house-fast-charlotte"
+            className="text-green-600 font-semibold underline ml-1"
+          >
+            Learn how to sell your house fast in Charlotte.
+          </a>
         </p>
 
         <div className="mt-10 flex justify-center">
-          <button className="bg-green-600 hover:bg-green-700 text-white text-lg font-semibold px-8 py-4 rounded-lg">
-            Get My Cash Offer
-          </button>
+          <a
+            href="/sell-house-fast-charlotte"
+           className="bg-green-600 hover:bg-green-700 text-white text-lg font-semibold px-8 py-4 rounded-lg inline-block"
+        >
+          Sell My House Fast in Charlotte
+          </a>
+
         </div>
       </section>
 
@@ -139,6 +149,35 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+          <p className="text-gray-600 mt-8 text-center">
+            Inherited a property? Learn how we help homeowners{" "}
+            <a
+              href="/sell-inherited-house-charlotte"
+              className="text-green-600 font-semibold underline"
+            >
+              sell inherited houses in Charlotte
+            </a>.
+          </p>
+          <p className="text-gray-600 mt-4 text-center">
+            Facing foreclosure? See options to{" "}
+            <a
+              href="/stop-foreclosure-charlotte"
+              className="text-green-600 font-semibold underline"
+            >
+              stop foreclosure in Charlotte
+            </a>.
+          </p>
+          <p className="mt-6 text-gray-700">
+            If you’re behind on payments, we may be able to help you{" "}
+            <a
+              href="/stop-foreclosure-charlotte"
+              className="text-green-600 font-semibold underline"
+            >
+              stop foreclosure in Charlotte
+            </a>.
+          </p>
+
     </main>
   );
 }
