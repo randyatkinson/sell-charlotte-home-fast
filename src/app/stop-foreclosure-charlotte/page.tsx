@@ -1,3 +1,5 @@
+import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -9,6 +11,20 @@ export const metadata: Metadata = {
 export default function StopForeclosureCharlotte() {
   return (
     <main className="min-h-screen bg-white">
+      <BreadcrumbSchema
+  crumbs={[
+    { name: "Home", url: "https://sellcharlottehomefast.com/" },
+    {
+      name: "Motivations",
+      url: "https://sellcharlottehomefast.com/motivations",
+    },
+    {
+      name: "Stop Foreclosure",
+      url: "https://sellcharlottehomefast.com/stop-foreclosure-charlotte",
+    },
+  ]}
+/>
+
             {/* Breadcrumb Schema */}
       <script
         type="application/ld+json"
