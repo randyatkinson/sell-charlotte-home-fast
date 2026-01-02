@@ -29,6 +29,29 @@ export default function RootLayout({
     <html lang="en">
             <body>
         {children}
+        <footer className="bg-gray-100 border-t border-gray-200 mt-20">
+  <div className="max-w-6xl mx-auto px-6 py-8 text-sm text-gray-600 flex flex-col md:flex-row justify-between">
+    <div>
+      © {new Date().getFullYear()} Sell Charlotte Home Fast
+    </div>
+
+    <div className="mt-4 md:mt-0 space-x-4">
+      <a href="/sell-house-fast-charlotte" className="hover:underline">
+        Sell Fast
+      </a>
+      <a href="/motivations" className="hover:underline">
+        Motivations
+      </a>
+      <a href="/locations" className="hover:underline">
+        Locations
+      </a>
+      <a href="/site-map" className="hover:underline">
+        Site Map
+      </a>
+    </div>
+  </div>
+</footer>
+
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
