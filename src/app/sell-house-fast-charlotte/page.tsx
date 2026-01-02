@@ -269,6 +269,64 @@ export default function SellHouseFastCharlotte() {
           .
         </p>
       </section>
+              {/* FAQ (On-Page) */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold text-center">
+          Frequently Asked Questions
+        </h2>
+
+        <div className="mt-10 space-y-6 max-w-4xl mx-auto">
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              How fast can you buy my house in Charlotte?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              We can typically make a cash offer within 24 hours and close in as
+              little as 7 days, depending on your situation.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Do I need to make repairs before selling?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              No. We buy houses in Charlotte in any condition, including homes
+              that need major repairs, updates, or cleanup.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Are there any fees or commissions?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              There are no commissions or hidden fees. We cover most typical
+              closing costs, so you can keep more cash.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Can you help if I am facing foreclosure?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Yes. If you’re behind on payments, we may be able to help you sell
+              quickly and avoid foreclosure in Charlotte.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              What types of properties do you buy?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              We buy single-family homes, townhouses, inherited properties,
+              rental houses, and houses that need repairs.
+            </p>
+          </div>
+        </div>
+      </section>
             {/* Locations We Serve */}
       <section className="bg-gray-50 py-16 px-6">
         <div className="max-w-6xl mx-auto">
