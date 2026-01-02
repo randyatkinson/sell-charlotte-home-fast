@@ -239,6 +239,15 @@ export default function Home() {
               We buy houses in Monroe
             </a>.
           </p>
+          <p className="text-gray-600 mt-4 text-center">
+              See all areas we serve on our{" "}
+              <a
+                href="/locations"
+                className="text-green-600 font-semibold underline"
+              >
+                Locations page
+              </a>.
+            </p>
 
     </main>
   );
