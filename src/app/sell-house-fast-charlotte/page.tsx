@@ -392,6 +392,14 @@ export default function SellHouseFastCharlotte() {
           </ul>
         </div>
       </section>
+        <p className="mt-6 text-gray-700">
+          Need help with a specific situation? Visit our{" "}
+          <a href="/motivations" className="text-green-600 font-semibold underline">
+            motivations page
+          </a>{" "}
+          to learn more.
+        </p>
+
             {/* CTA */}
       <section id="lead-form" className="bg-green-600 py-20 px-6">
         <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">
