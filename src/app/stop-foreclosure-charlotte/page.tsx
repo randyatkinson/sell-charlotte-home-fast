@@ -9,6 +9,54 @@ export const metadata: Metadata = {
 export default function StopForeclosureCharlotte() {
   return (
     <main className="min-h-screen bg-white">
+            {/* FAQ Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "Can you help me stop foreclosure in Charlotte?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "Yes. If timing is tight, we may be able to buy your house quickly for cash so you can avoid foreclosure in Charlotte.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "How fast can you close?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "We can often close in as little as 7 days, though timelines vary based on the property and your situation.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do I need to make repairs or clean the house?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "No. We buy houses as-is, so you don’t need to fix anything or clean out the property.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "What if I’m already behind on payments?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "You may still have options. A fast cash sale can help you move forward if selling is the best fit for your timeline.",
+                },
+              },
+            ],
+          }),
+        }}
+      />
       {/* Hero */}
       <section className="px-6 py-20 max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold leading-tight">
@@ -98,6 +146,52 @@ export default function StopForeclosureCharlotte() {
       </section>
 
       {/* CTA */}
+            {/* FAQ (On-Page) */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold text-center">
+          Foreclosure FAQs
+        </h2>
+
+        <div className="mt-10 space-y-6 max-w-4xl mx-auto">
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Can you help me stop foreclosure in Charlotte?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Yes. If timing is tight, we may be able to buy your house quickly for
+              cash so you can avoid foreclosure in Charlotte.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">How fast can you close?</h3>
+            <p className="mt-2 text-gray-600">
+              We can often close in as little as 7 days, though timelines vary based on
+              the property and your situation.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Do I need to make repairs or clean the house?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              No. We buy houses as-is, so you don’t need to fix anything or clean out
+              the property.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              What if I’m already behind on payments?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              You may still have options. A fast cash sale can help you move forward
+              if selling is the best fit for your timeline.
+            </p>
+          </div>
+        </div>
+      </section>
       <section className="bg-green-600 py-20 px-6">
         <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">
           <h2 className="text-3xl font-bold">

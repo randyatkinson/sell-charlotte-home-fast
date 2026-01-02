@@ -9,6 +9,54 @@ export const metadata: Metadata = {
 export default function SellHouseAsIsCharlotte() {
   return (
     <main className="min-h-screen bg-white">
+            {/* FAQ Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "What does it mean to sell a house as-is in Charlotte?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "Selling as-is means you sell the home in its current condition without making repairs or improvements.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do you buy houses that need major repairs?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "Yes. We buy houses that need repairs, updates, cleanouts, or have deferred maintenance.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do I need to clean the property before selling?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "No. You can leave unwanted items behind. We buy as-is and can handle cleanout after closing.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "How quickly can you close on an as-is sale?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "We can often close in as little as 7 days, or pick a date that works for you.",
+                },
+              },
+            ],
+          }),
+        }}
+      />
       {/* Hero */}
       <section className="px-6 py-20 max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold leading-tight">
@@ -84,7 +132,52 @@ export default function SellHouseAsIsCharlotte() {
           </div>
         </div>
       </section>
+              {/* FAQ (On-Page) */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold text-center">As-Is Sale FAQs</h2>
 
+        <div className="mt-10 space-y-6 max-w-4xl mx-auto">
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              What does it mean to sell a house as-is in Charlotte?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Selling as-is means you sell the home in its current condition without
+              making repairs or improvements.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Do you buy houses that need major repairs?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Yes. We buy houses that need repairs, updates, cleanouts, or have
+              deferred maintenance.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Do I need to clean the property before selling?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              No. You can leave unwanted items behind. We buy as-is and can handle
+              cleanout after closing.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              How quickly can you close on an as-is sale?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              We can often close in as little as 7 days, or pick a date that works
+              for you.
+            </p>
+          </div>
+        </div>
+      </section>
       {/* CTA */}
       <section className="bg-green-600 py-20 px-6">
         <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">

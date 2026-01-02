@@ -9,6 +9,54 @@ export const metadata: Metadata = {
 export default function SellHouseDivorceCharlotte() {
   return (
     <main className="min-h-screen bg-white">
+            {/* FAQ Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "Can you buy a house in Charlotte during a divorce?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "Yes. We can make a cash offer and work toward a simple sale timeline if both parties agree to sell the property.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do we need to make repairs before selling?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "No. We buy houses as-is, so you don’t need to repair, clean, or stage the home.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "How fast can the house be sold?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "We can often close in as little as 7 days, or choose a later date if you need more time.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do you charge commissions or fees?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "No commissions. We aim to keep the process simple with no hidden fees.",
+                },
+              },
+            ],
+          }),
+        }}
+      />
       {/* Hero */}
       <section className="px-6 py-20 max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold leading-tight">
@@ -72,7 +120,47 @@ export default function SellHouseDivorceCharlotte() {
           legal questions, consider speaking with a qualified attorney.
         </p>
       </section>
+              {/* FAQ (On-Page) */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold text-center">Divorce FAQs</h2>
 
+        <div className="mt-10 space-y-6 max-w-4xl mx-auto">
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Can you buy a house in Charlotte during a divorce?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Yes. We can make a cash offer and work toward a simple sale timeline
+              if both parties agree to sell the property.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Do we need to make repairs before selling?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              No. We buy houses as-is, so you don’t need to repair, clean, or stage
+              the home.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">How fast can the house be sold?</h3>
+            <p className="mt-2 text-gray-600">
+              We can often close in as little as 7 days, or choose a later date if
+              you need more time.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">Do you charge commissions or fees?</h3>
+            <p className="mt-2 text-gray-600">
+              No commissions. We aim to keep the process simple with no hidden fees.
+            </p>
+          </div>
+        </div>
+      </section>
       {/* CTA */}
       <section className="bg-green-600 py-20 px-6">
         <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">

@@ -9,6 +9,63 @@ export const metadata: Metadata = {
 export default function SellInheritedHouseCharlotte() {
   return (
     <main className="min-h-screen bg-white">
+            {/* FAQ Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "Can I sell an inherited house fast in Charlotte?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "Yes. We can make a cash offer and help you sell the inherited property as-is in Charlotte with a simple closing process.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do I need to clean out the house before selling?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "No. You can sell the property as-is and leave unwanted items behind. We can handle cleanout after closing.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "What if there are multiple heirs?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "If all decision-makers agree to sell, we can move forward and coordinate a smooth closing timeline.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do you buy inherited homes that need repairs?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "Yes. We buy inherited houses in any condition, including homes that need updates, repairs, or have deferred maintenance.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "How long does it take to close on an inherited house sale?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "We can often close in as little as 7 days, or choose a later date if you need more time.",
+                },
+              },
+            ],
+          }),
+        }}
+      />
       {/* Hero */}
       <section className="px-6 py-20 max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold leading-tight">
@@ -67,7 +124,64 @@ export default function SellInheritedHouseCharlotte() {
           <li>Flexible closing dates</li>
         </ul>
       </section>
+              {/* FAQ (On-Page) */}
+      <section className="py-16 px-6 max-w-6xl mx-auto">
+        <h2 className="text-3xl font-bold text-center">
+          Inherited House FAQs
+        </h2>
 
+        <div className="mt-10 space-y-6 max-w-4xl mx-auto">
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Can I sell an inherited house fast in Charlotte?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Yes. We can make a cash offer and help you sell the inherited
+              property as-is in Charlotte with a simple closing process.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Do I need to clean out the house before selling?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              No. You can sell the property as-is and leave unwanted items
+              behind. We can handle cleanout after closing.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              What if there are multiple heirs?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              If all decision-makers agree to sell, we can move forward and
+              coordinate a smooth closing timeline.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              Do you buy inherited homes that need repairs?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              Yes. We buy inherited houses in any condition, including homes
+              that need updates, repairs, or have deferred maintenance.
+            </p>
+          </div>
+
+          <div className="border border-gray-200 rounded-lg p-6">
+            <h3 className="text-xl font-semibold">
+              How long does it take to close on an inherited house sale?
+            </h3>
+            <p className="mt-2 text-gray-600">
+              We can often close in as little as 7 days, or choose a later date
+              if you need more time.
+            </p>
+          </div>
+        </div>
+      </section>
       {/* CTA */}
       <section className="bg-green-600 py-20 px-6">
         <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">
