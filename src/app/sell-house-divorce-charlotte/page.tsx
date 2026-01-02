@@ -188,6 +188,15 @@ export default function SellHouseDivorceCharlotte() {
           in Charlotte.
         </p>
       </div>
+          {/* Locations Link */}
+        <p className="text-center text-gray-600 pb-8">
+          We buy houses throughout the Charlotte area.{" "}
+          <a href="/locations" className="text-green-600 font-semibold underline">
+            View all locations we serve
+          </a>
+          .
+        </p>
+
       {/* CTA */}
       <section className="bg-green-600 py-20 px-6">
         <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">

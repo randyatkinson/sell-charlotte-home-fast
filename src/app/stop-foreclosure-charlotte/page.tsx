@@ -171,6 +171,14 @@ export default function StopForeclosureCharlotte() {
           in Charlotte.
         </p>
       </div>
+      {/* Locations Link */}
+      <p className="text-center text-gray-600 pb-8">
+        We buy houses throughout the Charlotte area.{" "}
+        <a href="/locations" className="text-green-600 font-semibold underline">
+          View all locations we serve
+        </a>
+        .
+      </p>
       {/* CTA */}
             {/* FAQ (On-Page) */}
       <section className="py-16 px-6 max-w-6xl mx-auto">
