@@ -182,6 +182,34 @@ export default function SellInheritedHouseCharlotte() {
           </div>
         </div>
       </section>
+            {/* Related Situations */}
+      <div className="max-w-6xl mx-auto px-6 pb-12 text-center text-gray-700">
+        <p>
+          Also dealing with other challenges? You may want to learn how we help
+          homeowners{" "}
+          <a
+            href="/stop-foreclosure-charlotte"
+            className="text-green-600 font-semibold underline"
+          >
+            stop foreclosure
+          </a>
+          ,{" "}
+          <a
+            href="/sell-house-divorce-charlotte"
+            className="text-green-600 font-semibold underline"
+          >
+            sell during divorce
+          </a>
+          , or{" "}
+          <a
+            href="/sell-house-as-is-charlotte"
+            className="text-green-600 font-semibold underline"
+          >
+            sell houses as-is
+          </a>{" "}
+          in Charlotte.
+        </p>
+      </div>
       {/* CTA */}
       <section className="bg-green-600 py-20 px-6">
         <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">
