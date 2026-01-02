@@ -144,7 +144,33 @@ export default function StopForeclosureCharlotte() {
           </div>
         </div>
       </section>
-
+              {/* Related Situations */}
+      <div className="max-w-6xl mx-auto px-6 pb-12 text-center text-gray-700">
+        <p>
+          Need help with another situation? Learn how we help homeowners{" "}
+          <a
+            href="/sell-inherited-house-charlotte"
+            className="text-green-600 font-semibold underline"
+          >
+            sell inherited houses
+          </a>
+          ,{" "}
+          <a
+            href="/sell-house-divorce-charlotte"
+            className="text-green-600 font-semibold underline"
+          >
+            sell during divorce
+          </a>
+          , or{" "}
+          <a
+            href="/sell-house-as-is-charlotte"
+            className="text-green-600 font-semibold underline"
+          >
+            sell houses as-is
+          </a>{" "}
+          in Charlotte.
+        </p>
+      </div>
       {/* CTA */}
             {/* FAQ (On-Page) */}
       <section className="py-16 px-6 max-w-6xl mx-auto">
