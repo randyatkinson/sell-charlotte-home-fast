@@ -9,6 +9,146 @@ export const metadata: Metadata = {
 export default function SellHouseFastCharlotte() {
   return (
     <main className="min-h-screen bg-white">
+            {/* FAQ Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "How fast can you buy my house in Charlotte?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "We can typically make a cash offer within 24 hours and close in as little as 7 days, depending on your situation.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do I need to make repairs before selling?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "No. We buy houses in Charlotte in any condition, including properties that need major repairs or updates.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Are there any fees or commissions?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "There are no commissions or hidden fees. We cover most typical closing costs so you can keep more cash.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Can you help if I am facing foreclosure?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "Yes. If you are behind on payments, we may be able to help you sell quickly and avoid foreclosure in Charlotte.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "What types of properties do you buy?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "We buy single-family homes, townhouses, inherited properties, rental houses, and houses that need repairs.",
+                },
+              },
+            ],
+          }),
+        }}
+      />
+          {/* SERVICE + FAQ SCHEMA */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            name: "Cash Home Buying Service in Charlotte, NC",
+            serviceType: "Cash home buying",
+            provider: {
+              "@type": ["LocalBusiness", "RealEstateAgent"],
+              name: "Sell Charlotte Home Fast",
+              url: "https://sellcharlottehomefast.com",
+            },
+            areaServed: {
+              "@type": "City",
+              name: "Charlotte",
+              addressRegion: "NC",
+              addressCountry: "US",
+            },
+            description:
+              "We buy houses for cash in Charlotte, NC in any condition. No repairs, no commissions, and flexible closing dates.",
+          }),
+        }}
+      />
+
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "How fast can you buy my house in Charlotte?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "We can typically make a cash offer within 24 hours and close in as little as 7 days.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do I need to make repairs?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text:
+                    "No. We buy houses in any condition and you never need to fix anything.",
+                },
+              },
+            ],
+          }),
+        }}
+      />
+              <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            name: "Cash Home Buying Service in Charlotte, NC",
+            serviceType: "Cash home buying",
+            provider: {
+              "@type": ["LocalBusiness", "RealEstateAgent"],
+              name: "Sell Charlotte Home Fast",
+              url: "https://sellcharlottehomefast.com",
+            },
+            areaServed: {
+              "@type": "City",
+              name: "Charlotte",
+              addressRegion: "NC",
+              addressCountry: "US",
+            },
+            description:
+              "We buy houses for cash in Charlotte, NC in any condition. No repairs, no commissions, and flexible closing dates.",
+            offers: {
+              "@type": "Offer",
+              availability: "https://schema.org/InStock",
+            },
+          }),
+        }}
+      />
       {/* Hero */}
       <section className="px-6 py-20 max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold leading-tight">
