@@ -9,6 +9,30 @@ export const metadata: Metadata = {
 export default function SellHouseFastCharlotte() {
   return (
     <main className="min-h-screen bg-white">
+            {/* Breadcrumb Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: "https://sellcharlottehomefast.com/",
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Sell House Fast Charlotte",
+                item: "https://sellcharlottehomefast.com/sell-house-fast-charlotte",
+              },
+            ],
+          }),
+        }}
+      />
             {/* FAQ Schema */}
       <script
         type="application/ld+json"

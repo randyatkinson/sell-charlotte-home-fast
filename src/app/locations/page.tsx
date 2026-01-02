@@ -18,6 +18,30 @@ const locations = [
 export default function LocationsPage() {
   return (
     <main className="min-h-screen bg-white">
+            {/* Breadcrumb Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              {
+                "@type": "ListItem",
+                position: 1,
+                name: "Home",
+                item: "https://sellcharlottehomefast.com/",
+              },
+              {
+                "@type": "ListItem",
+                position: 2,
+                name: "Locations",
+                item: "https://sellcharlottehomefast.com/locations",
+              },
+            ],
+          }),
+        }}
+      />
       {/* Hero */}
       <section className="px-6 py-20 max-w-6xl mx-auto">
         <h1 className="text-4xl md:text-5xl font-bold leading-tight">

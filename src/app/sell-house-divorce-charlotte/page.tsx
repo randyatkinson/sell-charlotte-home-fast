@@ -9,6 +9,21 @@ export const metadata: Metadata = {
 export default function SellHouseDivorceCharlotte() {
   return (
     <main className="min-h-screen bg-white">
+            {/* Breadcrumb Schema */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            itemListElement: [
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://sellcharlottehomefast.com/" },
+              { "@type": "ListItem", position: 2, name: "Motivations", item: "https://sellcharlottehomefast.com/motivations" },
+              { "@type": "ListItem", position: 3, name: "Divorce", item: "https://sellcharlottehomefast.com/sell-house-divorce-charlotte" },
+            ],
+          }),
+        }}
+      />
             {/* FAQ Schema */}
       <script
         type="application/ld+json"
