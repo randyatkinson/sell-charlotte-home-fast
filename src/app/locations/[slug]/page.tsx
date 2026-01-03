@@ -1,3 +1,5 @@
+import FaqSchema, { type FAQItem } from "@/components/FaqSchema";
+import FaqSection from "@/components/FaqSection";
 import type { Metadata } from "next";
 import { LOCATIONS, type Location } from "@/lib/locations";
 
@@ -6,6 +8,31 @@ type Props = { params: Promise<{ slug: string }> };
 function getLocation(slug: string): Location | undefined {
   const clean = decodeURIComponent(slug).trim().toLowerCase();
   return LOCATIONS.find((l) => l.slug === clean);
+}
+function buildLocationSchema(loc: Location) {
+  return {
+    "@context": "https://schema.org",
+    "@type": ["LocalBusiness", "RealEstateAgent"],
+    name: `Sell Charlotte Home Fast - ${loc.city}, ${loc.state}`,
+    url: `https://sellcharlottehomefast.com/locations/${loc.slug}`,
+    areaServed: {
+      "@type": "City",
+      name: loc.city,
+      addressRegion: loc.state,
+      addressCountry: "US",
+    },
+    description: `We buy houses for cash in ${loc.city}, ${loc.state}. Sell your house as-is with no fees or commissions.`,
+    serviceOffered: {
+      "@type": "Service",
+      name: `Cash Home Buying in ${loc.city}`,
+      areaServed: {
+        "@type": "City",
+        name: loc.city,
+        addressRegion: loc.state,
+        addressCountry: "US",
+      },
+    },
+  };
 }
 
 export function generateStaticParams() {
@@ -54,10 +81,47 @@ export default async function LocationPage({ params }: Props) {
       </main>
     );
   }
+    const locationSchema = buildLocationSchema(loc);
+
+  const faqs: FAQItem[] = [
+    {
+      question: `Do you buy houses in ${loc.city}, ${loc.state} as-is?`,
+      answer:
+        "Yes. We buy houses as-is, so you don’t need to make repairs, clean, or renovate. We make a cash offer based on the property and your timeline.",
+    },
+    {
+      question: `How fast can you close on a house in ${loc.city}?`,
+      answer:
+        "We can often close in as little as 7 days, but we can also work around your schedule if you need more time.",
+    },
+    {
+      question: "Do I have to pay commissions or fees?",
+      answer:
+        "No. There are no real estate commissions and typically no out-of-pocket fees. We aim to keep the process simple and transparent.",
+    },
+    {
+      question: "What types of properties do you buy?",
+      answer:
+        "We buy single-family homes, rentals, inherited properties, homes with repairs needed, and more. Condition isn’t a problem.",
+    },
+    {
+      question: "What’s the next step to get an offer?",
+      answer:
+        "Send your property address and a few details through our form. We’ll follow up quickly and provide a no-obligation cash offer.",
+    },
+  ];
 
   return (
-    <main className="min-h-screen bg-white">
-      <section className="px-6 py-20 max-w-6xl mx-auto">
+  <main className="min-h-screen bg-white">
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(locationSchema),
+      }}
+    />
+    <FaqSchema faqs={faqs} />
+    <section className="px-6 py-20 max-w-6xl mx-auto">
+
         <h1 className="text-4xl md:text-5xl font-bold">
           {loc.primaryKeyword}
         </h1>
@@ -76,6 +140,10 @@ export default async function LocationPage({ params }: Props) {
           </a>
         </div>
       </section>
+      <FaqSection
+        title={`FAQs About Selling a House Fast in ${loc.city}`}
+        faqs={faqs}
+      />
     </main>
   );
 }

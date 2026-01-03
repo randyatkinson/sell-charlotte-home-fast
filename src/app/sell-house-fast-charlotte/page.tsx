@@ -2,6 +2,8 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 import type { Metadata } from "next";
 
+import MultiStepLeadForm from "@/components/MultiStepLeadForm";
+
 export const metadata: Metadata = {
   title: "Sell House Fast Charlotte NC | Cash Home Buyers",
   description:
@@ -436,26 +438,11 @@ export default function SellHouseFastCharlotte() {
         </p>
 
             {/* CTA */}
-      <section id="lead-form" className="bg-green-600 py-20 px-6">
-        <div className="max-w-3xl mx-auto bg-white rounded-lg shadow-lg p-8 text-center">
-          <h2 className="text-3xl font-bold">
-            Get a Fair Cash Offer for Your Charlotte Home
-          </h2>
-
-          <p className="mt-4 text-gray-600">
-            No pressure. No obligation. Just a fast, fair cash offer.
-          </p>
-
-          <div className="mt-6">
-            <a
-              href="/#lead-form"
-              className="inline-block bg-green-600 hover:bg-green-700 text-white text-lg font-semibold px-8 py-4 rounded-md"
-            >
-              Get My Cash Offer
-            </a>
-          </div>
-        </div>
-      </section>
+          <section id="lead-form" className="bg-green-600 py-20 px-6">
+            <div className="max-w-3xl mx-auto">
+              <MultiStepLeadForm sourcePage="/sell-house-fast-charlotte" />
+            </div>
+          </section>
     </main>
   );
 }
