@@ -32,7 +32,7 @@ export default function RootLayout({
         <footer className="bg-gray-100 border-t border-gray-200 mt-20">
   <div className="max-w-6xl mx-auto px-6 py-8 text-sm text-gray-600 flex flex-col md:flex-row justify-between">
     <div>
-      © {new Date().getFullYear()} Sell Charlotte Home Fast
+      © 2026 Sell Charlotte Home Fast
     </div>
 
     <div className="mt-4 md:mt-0 space-x-4">
@@ -105,6 +105,7 @@ export default function RootLayout({
           }}
         />
       </body>
+
 
     </html>
   );

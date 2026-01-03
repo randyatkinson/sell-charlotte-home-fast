@@ -1,3 +1,5 @@
+import { LOCATIONS } from "@/lib/locations";
+
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -5,15 +7,6 @@ export const metadata: Metadata = {
   description:
     "We buy houses for cash in Charlotte and nearby areas including Matthews, Huntersville, Concord, Gastonia, and Monroe. Sell as-is with no fees.",
 };
-
-const locations = [
-  { name: "Charlotte, NC", href: "/sell-house-fast-charlotte" },
-  { name: "Matthews, NC", href: "/we-buy-houses-matthews-nc" },
-  { name: "Huntersville, NC", href: "/we-buy-houses-huntersville-nc" },
-  { name: "Concord, NC", href: "/we-buy-houses-concord-nc" },
-  { name: "Gastonia, NC", href: "/we-buy-houses-gastonia-nc" },
-  { name: "Monroe, NC", href: "/we-buy-houses-monroe-nc" },
-];
 
 export default function LocationsPage() {
   return (
@@ -74,15 +67,17 @@ export default function LocationsPage() {
           </p>
 
           <ul className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-4">
-            {locations.map((loc) => (
-              <li key={loc.href}>
+            {LOCATIONS.map((loc) => (
+              <li key={loc.slug}>
                 <a
-                  href={loc.href}
+                  href={`/locations/${loc.slug}`}
                   className="block bg-white border border-gray-200 rounded-lg p-5 hover:border-green-600"
                 >
-                  <div className="text-lg font-semibold">{loc.name}</div>
+                  <div className="text-lg font-semibold">
+                    {loc.city}, {loc.state}
+                  </div>
                   <div className="mt-1 text-gray-600">
-                    Learn about selling fast in {loc.name}
+                    Learn about selling fast in {loc.city}
                   </div>
                 </a>
               </li>
