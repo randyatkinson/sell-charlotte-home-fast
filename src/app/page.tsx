@@ -106,6 +106,13 @@ export default function Home() {
             Fill out the form below and we’ll contact you within 24 hours.
             No obligation. No pressure.
           </p>
+            <section className="bg-gray-50 py-10 px-6">
+            <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+              <div>⭐⭐⭐⭐⭐ 5-Star Local Buyer</div>
+              <div>🏆 Trusted Charlotte Cash Buyer</div>
+              <div>📍 Serving Charlotte Since 2024</div>
+            </div>
+          </section>
 
           <form
               action="/api/lead"

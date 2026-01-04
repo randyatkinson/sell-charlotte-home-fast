@@ -1,3 +1,4 @@
+import Script from "next/script";
 import type { Metadata } from "next";
 import "./globals.css";
 
@@ -26,8 +27,23 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-            <body>
+  <html lang="en">
+    <Script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-HJVSLPNFCK"
+      strategy="beforeInteractive"
+    />
+    <Script id="ga4" strategy="afterInteractive">
+      {`
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-HJVSLPNFCK');
+      `}
+    </Script>
+
+    <body>
+
         {children}
         <footer className="bg-gray-100 border-t border-gray-200 mt-20">
   <div className="max-w-6xl mx-auto px-6 py-8 text-sm text-gray-600 flex flex-col md:flex-row justify-between">
@@ -45,15 +61,18 @@ export default function RootLayout({
       <a href="/locations" className="hover:underline">
         Locations
       </a>
-      <a href="/site-map" className="hover:underline">
-        Site Map
-      </a>
+        <a href="/sitemap.xml" className="hover:underline">
+          Sitemap
+        </a>
+
     </div>
   </div>
 </footer>
 
-        <script
+        <Script
+          id="localbusiness-schema"
           type="application/ld+json"
+          strategy="beforeInteractive"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
@@ -61,42 +80,12 @@ export default function RootLayout({
               name: "Sell Charlotte Home Fast",
               url: "https://sellcharlottehomefast.com",
               areaServed: [
-                {
-                  "@type": "City",
-                  name: "Charlotte",
-                  addressRegion: "NC",
-                  addressCountry: "US",
-                },
-                {
-                  "@type": "City",
-                  name: "Matthews",
-                  addressRegion: "NC",
-                  addressCountry: "US",
-                },
-                {
-                  "@type": "City",
-                  name: "Huntersville",
-                  addressRegion: "NC",
-                  addressCountry: "US",
-                },
-                {
-                  "@type": "City",
-                  name: "Concord",
-                  addressRegion: "NC",
-                  addressCountry: "US",
-                },
-                {
-                  "@type": "City",
-                  name: "Gastonia",
-                  addressRegion: "NC",
-                  addressCountry: "US",
-                },
-                {
-                  "@type": "City",
-                  name: "Monroe",
-                  addressRegion: "NC",
-                  addressCountry: "US",
-                },
+                { "@type": "City", name: "Charlotte", addressRegion: "NC", addressCountry: "US" },
+                { "@type": "City", name: "Matthews", addressRegion: "NC", addressCountry: "US" },
+                { "@type": "City", name: "Huntersville", addressRegion: "NC", addressCountry: "US" },
+                { "@type": "City", name: "Concord", addressRegion: "NC", addressCountry: "US" },
+                { "@type": "City", name: "Gastonia", addressRegion: "NC", addressCountry: "US" },
+                { "@type": "City", name: "Monroe", addressRegion: "NC", addressCountry: "US" },
               ],
               description:
                 "We buy houses for cash in Charlotte, NC and surrounding areas. Sell as-is with no repairs, no fees, and flexible closing.",
